@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/eta-pair-onsite-odlro; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24364883>
+
 # Thermal eta-pair order: replay supplement
 Research record: [Thermal eta-pair order at exact half filling with on-site repulsion](https://supermatics.io/research/koma-onsite).
 
