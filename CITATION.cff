@@ -4,9 +4,9 @@ title: 'Thermal eta-pair order: replay supplement'
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
 doi: 10.5281/zenodo.24364885
-url: https://supermatics.io/research/koma-onsite
+url: https://doi.org/10.5281/zenodo.24364883
 version: 1.0.0
 license: Apache-2.0

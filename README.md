@@ -1,11 +1,11 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/eta-pair-onsite-odlro; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24364883>
 
 # Thermal eta-pair order: replay supplement
-Research record: [Thermal eta-pair order at exact half filling with on-site repulsion](https://supermatics.io/research/koma-onsite).
+Research record: [Thermal eta-pair order at exact half filling with on-site repulsion](https://doi.org/10.5281/zenodo.24364883).
 
-Davis Rens, SuperMatics Inc. ([ORCID](https://orcid.org/0000-0001-5839-5197)).
+Davis Rens, SuperMatics (acquired 2026) ([ORCID](https://orcid.org/0000-0001-5839-5197)).
 
 This repository accompanies the preprint [Thermal eta-pair order at exact half filling with on-site repulsion](https://doi.org/10.5281/zenodo.24364883). The archived software release is [10.5281/zenodo.24364885](https://doi.org/10.5281/zenodo.24364885). The DOI links resolve after the records are published.
 
