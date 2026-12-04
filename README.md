@@ -1,8 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24364883>
-
 # Thermal eta-pair order: replay supplement
+
+Reproduce the finite matrix and integral checks for the thermal eta-pair order preprint.
+
+**Preprint, sole author: Davis Rens.** Lean covers the finite core only.
+
+Quick check (see dependencies below): `(cd replay && python check.py && python certify_integral.py)`.
+
 Research record: [Thermal eta-pair order at exact half filling with on-site repulsion](https://doi.org/10.5281/zenodo.24364883).
 
 Davis Rens, SuperMatics (acquired 2026) ([ORCID](https://orcid.org/0000-0001-5839-5197)).
@@ -41,3 +44,5 @@ AI agents contributed proofs, certificates, code, Lean sources and manuscript dr
 For citation, see the associated Zenodo records: [Thermal eta-pair order at exact half filling with on-site repulsion](https://doi.org/10.5281/zenodo.24364883); [Supplement to Thermal eta-pair order at exact half filling with on-site repulsion](https://doi.org/10.5281/zenodo.24364885).
 
 See [CITATION.cff](CITATION.cff) for citation metadata.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
